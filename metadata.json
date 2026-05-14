@@ -1,0 +1,10 @@
+{
+  "name": "NeuroBot",
+  "description": "A real-time AI companion that can see your screen and converse with you using Gemini Multimodal Live.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": []
+}

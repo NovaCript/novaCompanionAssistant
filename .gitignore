@@ -1,0 +1,38 @@
+# Зависимости и сборка
+node_modules/
+build/
+dist/
+coverage/
+
+# Переменные окружения
+.env*
+!.env.example
+
+# Базы данных (SQLite и локальные файлы БД)
+*.db
+*.sqlite
+*.sqlite3
+*.localdb
+
+# Логи и системные файлы
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Кэш инструментов разработки
+.vite/
+.turbo/
+.eslintcache
+TypeScript/
+
+# Настройки редакторов кода (IDE)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

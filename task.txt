@@ -1,0 +1,30 @@
+# Task Context
+
+1. [x] Understand user intent: Build a neuro-bot companion that uses screen sharing, voice input, and voice output to act as a live assistant.
+2. [x] Read gemini-api SKILL.md.
+3. [x] Create design document (design.md).
+4. [x] Implement Audio Processing Utils (Base64 encoding/decoding, PCM conversions) in src/lib/audioUtils.ts & src/lib/audio-worklet.ts.
+5. [x] Implement UI components (Shadcn setup, App.tsx dashboard).
+6. [x] Integrate `@google/genai` Live API in the React application (src/lib/useLiveAPI.ts).
+7. [x] Test connection and media streaming (via metadata.json update and visual hooks).
+8. [x] Create README.md with final instructions.
+9. [x] Apply "Sophisticated Dark" design theme directly to App.tsx, preserving existing layout patterns and functions.
+10. [x] Implement RU/EN localization with a dedicated translation dictionary and a square language toggle button in the top right corner.
+11. [x] Translate README.md into Russian language and add detailed step-by-step local setup instructions including API Key setup and running the project locally.
+12. [x] Implement dynamic voice selection dropdown and ability to change the shared screen stream without resetting the session.
+13. [x] Fix the voice update bug by adding missing dependencies (`lang`, `selectedVoice`) in the `useLiveAPI` connection hook.
+14. [x] Enhance voice labels with descriptions corresponding to voice characteristics (e.g. child, deep male, female).
+15. [x] Add Persona Context capability with Mode switcher (Default, Coder, Troll) in a dedicated dashboard panel.
+16. [x] Implement the `updateContext` function tool in `useLiveAPI` so Gemini can autonomously update its persona based on user instructions and update the UI textarea synchronously.
+17. [x] Adapt layout formatting and responsive boundaries so columns don't overflow the screen.
+18. [x] Make persona text editable and stateful for each locale and persona mode.
+19. [x] Update Troll persona description per user instructions.
+20. [x] Disable continuous screen transmission interval and implement `lookAtScreen` tool to provide screen images on demand.
+21. [x] Add code syntax highlighting functionality in the chat log (resembling GitHub Dark theme).
+22. [x] Make the Input Vectors panel collapsible to match the Persona Editor panel.
+23. [x] Rename persona translation labels (Default -> Custom, Coder -> Code, Troll -> Troll).
+24. [x] Implement localeStorage persistence for Language, Voice, Persona texts, and Persona mode settings so they don't reset on reload.
+25. [x] Implement localeStorage persistence for Chat messages.
+26. [x] Add a "Clear Chat" button to wipe chat history manually.
+27. [x] Restrict voices to "Charon" (Male Bass) and "Aoede" (Soft Female) per user request, and make Charon the default.
+28. [x] Update system instruction prompting to encourage expressive voice behaviors like `[laughs]` and `[sighs]`.
